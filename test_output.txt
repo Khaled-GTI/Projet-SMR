@@ -1,0 +1,13 @@
+﻿============================= test session starts =============================
+platform win32 -- Python 3.12.0, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\wesslati.khaled\AppData\Local\Programs\Python\Python312\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\wesslati.khaled\Desktop\Projects\Projet-SMR
+plugins: anyio-4.16.0
+collecting ... collected 37 items
+
+tests/test_llm_aggregator.py::test_aggregator_construction_no_real_loading PASSED [  2%]
+tests/test_llm_aggregator.py::test_aggregator_uses_singleton_llm_client PASSED [  5%]
+tests/test_llm_aggregator.py::test_aggregate_three_success PASSED        [  8%]
+tests/test_llm_aggregator.py::test_aggregate_three_success_no_confidence PASSED [ 10%]
+tests/test_llm_aggregator.py::test_aggregate_two_success_one_not_applicable PASSED [ 13%]
+tests/test_llm_aggregator.py::test_aggregate_one_success_two_not_applicable PASSED [ 16%]

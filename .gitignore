@@ -1,0 +1,66 @@
+# --- Tests ---
+tests/
+test_*.py
+*_test.py
+test_*.py.*
+
+# --- Debug & Logs ---
+debug_*.py
+check_*.py
+verify_*.py
+run_*.py
+*.log
+run.log
+
+# --- Backups ---
+.backup_pipeline/
+*.bak
+*.backup*
+*_backup*.py
+*_2026*.py
+analyze_backup*.py
+
+# --- Documentation (.md) ---
+*.md
+docs/*.md
+docs/.backup_pipeline/*.md
+.claude/memory/*.md
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv/
+
+# --- Sensible (ne jamais commit) ---
+.env
+*.env
+client_secret.json
+config/.env.example
+
+# --- IDE & Cache ---
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# --- Test cache ---
+.pytest_cache/
+.coverage
+htmlcov/
+
+# --- Build artifacts ---
+dist/
+build/
+*.egg-info/
+
+# --- Reports & output ---
+*.json
+!.gitignore
+report_*.py

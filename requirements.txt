@@ -1,0 +1,33 @@
+# Core
+python-dotenv==1.0.0
+
+# Gmail API
+google-api-python-client==2.117.0
+google-auth-httplib2==0.2.0
+google-auth-oauthlib==1.2.0
+
+# PostgreSQL
+sqlalchemy==2.0.25
+psycopg2-binary==2.9.9
+
+# LLM (Qwen2.5-1.5B optimized)
+transformers==5.22.1
+torch==2.14.1
+accelerate
+# Optimize RAM usage with bfloat16
+
+# Sandbox/Analysis
+requests==2.31.0
+python-magic==0.4.27
+clamd==1.0.2
+
+# Utility
+asyncio==3.4.3
+
+# Markdown support
+markdown==3.6.0
+
+# LangGraph (optional, for orchestration)
+# langgraph
+# langchain
+# langchain-openai
